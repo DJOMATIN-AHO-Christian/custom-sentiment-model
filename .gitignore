@@ -1,0 +1,7 @@
+# Exclude large model weights
+my-sentiment-model/model.safetensors
+my-sentiment-model/
+**/__pycache__/
+*.pyc
+results/
+logs/
